@@ -2,6 +2,36 @@
   "alerte": true,
   "eruptions": [
     {
+      "debut_utc": "2026-12-03T11:11:00Z",
+      "pic_utc": "2026-12-03T11:15:00Z",
+      "classe": "C1.0",
+      "region": null,
+      "position": null,
+      "vers_terre": "inconnu",
+      "arrivee_estimee_utc": null,
+      "fin_utc": "2026-12-03T11:21:00Z"
+    },
+    {
+      "debut_utc": "2026-12-03T10:06:00Z",
+      "pic_utc": "2026-12-03T10:11:00Z",
+      "classe": "C1.4",
+      "region": null,
+      "position": null,
+      "vers_terre": "inconnu",
+      "arrivee_estimee_utc": null,
+      "fin_utc": "2026-12-03T10:16:00Z"
+    },
+    {
+      "debut_utc": "2026-12-03T09:39:00Z",
+      "pic_utc": "2026-12-03T09:46:00Z",
+      "classe": "C4.0",
+      "region": null,
+      "position": null,
+      "vers_terre": "inconnu",
+      "arrivee_estimee_utc": null,
+      "fin_utc": "2026-12-03T09:49:00Z"
+    },
+    {
       "debut_utc": "2026-12-03T09:18:00Z",
       "pic_utc": "2026-12-03T09:25:00Z",
       "classe": "C8.9",
@@ -202,5 +232,5 @@
       "fin_utc": "2026-12-01T17:36:00Z"
     }
   ],
-  "mis_a_jour": "2026-12-03T09:47:40.648542+00:00"
+  "mis_a_jour": "2026-12-03T12:17:58.449105+00:00"
 }
