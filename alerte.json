@@ -180,27 +180,7 @@
       "vers_terre": "inconnu",
       "arrivee_estimee_utc": null,
       "fin_utc": "2026-12-02T11:02:00Z"
-    },
-    {
-      "debut_utc": "2026-12-02T09:26:00Z",
-      "pic_utc": "2026-12-02T09:50:00Z",
-      "classe": "C2.6",
-      "region": null,
-      "position": null,
-      "vers_terre": "inconnu",
-      "arrivee_estimee_utc": null,
-      "fin_utc": "2026-12-02T09:56:00Z"
-    },
-    {
-      "debut_utc": "2026-12-02T08:42:00Z",
-      "pic_utc": "2026-12-02T08:52:00Z",
-      "classe": "C1.4",
-      "region": null,
-      "position": null,
-      "vers_terre": "inconnu",
-      "arrivee_estimee_utc": null,
-      "fin_utc": "2026-12-02T09:02:00Z"
     }
   ],
-  "mis_a_jour": "2026-12-04T05:59:20.304880+00:00"
+  "mis_a_jour": "2026-12-04T10:08:02.051259+00:00"
 }
