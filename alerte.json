@@ -140,17 +140,7 @@
       "vers_terre": "inconnu",
       "arrivee_estimee_utc": null,
       "fin_utc": "2026-12-02T21:33:00Z"
-    },
-    {
-      "debut_utc": "2026-12-02T20:32:00Z",
-      "pic_utc": "2026-12-02T20:41:00Z",
-      "classe": "C1.8",
-      "region": null,
-      "position": null,
-      "vers_terre": "inconnu",
-      "arrivee_estimee_utc": null,
-      "fin_utc": "2026-12-02T20:46:00Z"
     }
   ],
-  "mis_a_jour": "2026-12-04T19:52:40.730380+00:00"
+  "mis_a_jour": "2026-12-04T20:50:07.558848+00:00"
 }
