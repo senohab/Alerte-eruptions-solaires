@@ -21,9 +21,9 @@
    "fin_utc": "2026-12-04T22:43:00Z"
   },
   {
-   "debut_utc": "2026-12-04T14:58:00Z",
+   "debut_utc": "2026-12-04T14:56:00Z",
    "pic_utc": "2026-12-04T15:06:00Z",
-   "classe": "C1.3",
+   "classe": "C1.4",
    "region": null,
    "position": null,
    "vers_terre": "inconnu",
@@ -33,17 +33,17 @@
   {
    "debut_utc": "2026-12-04T14:28:00Z",
    "pic_utc": "2026-12-04T14:51:00Z",
-   "classe": "C1.3",
+   "classe": "C1.4",
    "region": null,
    "position": null,
    "vers_terre": "inconnu",
    "arrivee_estimee_utc": null,
-   "fin_utc": "2026-12-04T14:58:00Z"
+   "fin_utc": "2026-12-04T14:56:00Z"
   },
   {
    "debut_utc": "2026-12-03T23:49:00Z",
    "pic_utc": "2026-12-03T23:57:00Z",
-   "classe": "C1.3",
+   "classe": "C1.4",
    "region": null,
    "position": null,
    "vers_terre": "inconnu",
@@ -51,7 +51,7 @@
    "fin_utc": "2026-12-04T00:03:00Z"
   },
   {
-   "debut_utc": "2026-12-03T19:46:00Z",
+   "debut_utc": "2026-12-03T19:47:00Z",
    "pic_utc": "2026-12-03T19:52:00Z",
    "classe": "C1.0",
    "region": null,
@@ -83,7 +83,7 @@
   {
    "debut_utc": "2026-12-03T09:39:00Z",
    "pic_utc": "2026-12-03T09:46:00Z",
-   "classe": "C4.1",
+   "classe": "C4.0",
    "region": null,
    "position": null,
    "vers_terre": "inconnu",
@@ -93,7 +93,7 @@
   {
    "debut_utc": "2026-12-03T09:18:00Z",
    "pic_utc": "2026-12-03T09:25:00Z",
-   "classe": "C9.0",
+   "classe": "C8.9",
    "region": null,
    "position": null,
    "vers_terre": "inconnu",
@@ -113,7 +113,7 @@
   {
    "debut_utc": "2026-12-03T07:17:00Z",
    "pic_utc": "2026-12-03T07:27:00Z",
-   "classe": "C3.1",
+   "classe": "C3.0",
    "region": null,
    "position": null,
    "vers_terre": "inconnu",
@@ -188,7 +188,7 @@
    "position": null,
    "vers_terre": "inconnu",
    "arrivee_estimee_utc": null,
-   "fin_utc": "2026-12-02T17:24:00Z"
+   "fin_utc": "2026-12-02T17:25:00Z"
   },
   {
    "debut_utc": "2026-12-02T14:58:00Z",
@@ -203,7 +203,7 @@
   {
    "debut_utc": "2026-12-02T11:08:00Z",
    "pic_utc": "2026-12-02T11:16:00Z",
-   "classe": "C9.2",
+   "classe": "C9.1",
    "region": null,
    "position": null,
    "vers_terre": "inconnu",
@@ -223,7 +223,7 @@
   {
    "debut_utc": "2026-12-02T09:26:00Z",
    "pic_utc": "2026-12-02T09:50:00Z",
-   "classe": "C2.5",
+   "classe": "C2.6",
    "region": null,
    "position": null,
    "vers_terre": "inconnu",
@@ -238,7 +238,7 @@
    "position": null,
    "vers_terre": "inconnu",
    "arrivee_estimee_utc": null,
-   "fin_utc": "2026-12-02T09:03:00Z"
+   "fin_utc": "2026-12-02T09:02:00Z"
   },
   {
    "debut_utc": "2026-12-02T05:21:00Z",
@@ -251,7 +251,7 @@
    "fin_utc": "2026-12-02T05:33:00Z"
   },
   {
-   "debut_utc": "2026-12-02T02:59:00Z",
+   "debut_utc": "2026-12-02T03:00:00Z",
    "pic_utc": "2026-12-02T03:14:00Z",
    "classe": "C1.0",
    "region": null,
@@ -271,9 +271,9 @@
    "fin_utc": "2026-12-02T00:08:00Z"
   },
   {
-   "debut_utc": "2026-12-01T20:45:00Z",
+   "debut_utc": "2026-12-01T20:46:00Z",
    "pic_utc": "2026-12-01T21:00:00Z",
-   "classe": "C1.1",
+   "classe": "C1.2",
    "region": null,
    "position": null,
    "vers_terre": "inconnu",
@@ -281,14 +281,14 @@
    "fin_utc": "2026-12-01T21:13:00Z"
   },
   {
-   "debut_utc": "2026-12-01T17:08:00Z",
+   "debut_utc": "2026-12-01T17:10:00Z",
    "pic_utc": "2026-12-01T17:24:00Z",
-   "classe": "C1.1",
+   "classe": "C1.2",
    "region": null,
    "position": null,
    "vers_terre": "inconnu",
    "arrivee_estimee_utc": null,
-   "fin_utc": "2026-12-01T17:37:00Z"
+   "fin_utc": "2026-12-01T17:36:00Z"
   },
   {
    "debut_utc": "2026-11-28T04:19:00Z",
