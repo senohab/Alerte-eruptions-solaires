@@ -60,17 +60,7 @@
       "vers_terre": "inconnu",
       "arrivee_estimee_utc": null,
       "fin_utc": "2026-12-09T14:58:00Z"
-    },
-    {
-      "debut_utc": "2026-12-09T05:14:00Z",
-      "pic_utc": "2026-12-09T05:27:00Z",
-      "classe": "C1.6",
-      "region": null,
-      "position": null,
-      "vers_terre": "inconnu",
-      "arrivee_estimee_utc": null,
-      "fin_utc": "2026-12-09T05:34:00Z"
     }
   ],
-  "mis_a_jour": "2026-12-11T03:16:40.123880+00:00"
+  "mis_a_jour": "2026-12-11T06:58:43.593982+00:00"
 }
