@@ -2,6 +2,16 @@
   "alerte": true,
   "eruptions": [
     {
+      "debut_utc": "2026-12-11T08:06:00Z",
+      "pic_utc": "2026-12-11T08:17:00Z",
+      "classe": "C1.1",
+      "region": null,
+      "position": null,
+      "vers_terre": "inconnu",
+      "arrivee_estimee_utc": null,
+      "fin_utc": "2026-12-11T08:25:00Z"
+    },
+    {
       "debut_utc": "2026-12-10T22:37:00Z",
       "pic_utc": "2026-12-10T22:45:00Z",
       "classe": "C2.0",
@@ -62,5 +72,5 @@
       "fin_utc": "2026-12-09T14:58:00Z"
     }
   ],
-  "mis_a_jour": "2026-12-11T06:58:43.593982+00:00"
+  "mis_a_jour": "2026-12-11T08:58:29.591357+00:00"
 }
