@@ -1,6 +1,26 @@
 {
  "eruptions": [
   {
+   "debut_utc": "2026-12-29T09:29:00Z",
+   "pic_utc": "2026-12-29T09:34:00Z",
+   "classe": "C1.1",
+   "region": null,
+   "position": null,
+   "vers_terre": "inconnu",
+   "arrivee_estimee_utc": null,
+   "fin_utc": "2026-12-29T09:41:00Z"
+  },
+  {
+   "debut_utc": "2026-12-29T05:07:00Z",
+   "pic_utc": "2026-12-29T05:20:00Z",
+   "classe": "C3.0",
+   "region": null,
+   "position": null,
+   "vers_terre": "inconnu",
+   "arrivee_estimee_utc": null,
+   "fin_utc": "2026-12-29T05:27:00Z"
+  },
+  {
    "debut_utc": "2026-12-28T16:39:00Z",
    "pic_utc": "2026-12-28T16:54:00Z",
    "classe": "C3.2",
