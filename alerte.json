@@ -2,6 +2,46 @@
   "alerte": true,
   "eruptions": [
     {
+      "debut_utc": "2027-01-02T05:02:00Z",
+      "pic_utc": "2027-01-02T05:11:00Z",
+      "classe": "C1.9",
+      "region": null,
+      "position": null,
+      "vers_terre": "inconnu",
+      "arrivee_estimee_utc": null,
+      "fin_utc": "2027-01-02T05:19:00Z"
+    },
+    {
+      "debut_utc": "2027-01-02T04:08:00Z",
+      "pic_utc": "2027-01-02T04:14:00Z",
+      "classe": "C1.6",
+      "region": null,
+      "position": null,
+      "vers_terre": "inconnu",
+      "arrivee_estimee_utc": null,
+      "fin_utc": "2027-01-02T04:18:00Z"
+    },
+    {
+      "debut_utc": "2027-01-02T01:31:00Z",
+      "pic_utc": "2027-01-02T01:37:00Z",
+      "classe": "C2.7",
+      "region": null,
+      "position": null,
+      "vers_terre": "inconnu",
+      "arrivee_estimee_utc": null,
+      "fin_utc": "2027-01-02T01:40:00Z"
+    },
+    {
+      "debut_utc": "2027-01-02T01:11:00Z",
+      "pic_utc": "2027-01-02T01:21:00Z",
+      "classe": "C2.7",
+      "region": null,
+      "position": null,
+      "vers_terre": "inconnu",
+      "arrivee_estimee_utc": null,
+      "fin_utc": "2027-01-02T01:25:00Z"
+    },
+    {
       "debut_utc": "2027-01-01T23:19:00Z",
       "pic_utc": "2027-01-01T23:30:00Z",
       "classe": "C8.5",
@@ -170,37 +210,7 @@
       "vers_terre": "inconnu",
       "arrivee_estimee_utc": null,
       "fin_utc": "2026-12-31T10:52:00Z"
-    },
-    {
-      "debut_utc": "2026-12-31T03:45:00Z",
-      "pic_utc": "2026-12-31T03:58:00Z",
-      "classe": "C1.1",
-      "region": null,
-      "position": null,
-      "vers_terre": "inconnu",
-      "arrivee_estimee_utc": null,
-      "fin_utc": "2026-12-31T04:07:00Z"
-    },
-    {
-      "debut_utc": "2026-12-31T00:52:00Z",
-      "pic_utc": "2026-12-31T01:08:00Z",
-      "classe": "C4.1",
-      "region": null,
-      "position": null,
-      "vers_terre": "inconnu",
-      "arrivee_estimee_utc": null,
-      "fin_utc": "2026-12-31T01:22:00Z"
-    },
-    {
-      "debut_utc": "2026-12-30T23:44:00Z",
-      "pic_utc": "2026-12-30T23:51:00Z",
-      "classe": "C1.0",
-      "region": null,
-      "position": null,
-      "vers_terre": "inconnu",
-      "arrivee_estimee_utc": null,
-      "fin_utc": "2026-12-30T23:59:00Z"
     }
   ],
-  "mis_a_jour": "2027-01-01T23:45:36.144696+00:00"
+  "mis_a_jour": "2027-01-02T05:44:28.790727+00:00"
 }
